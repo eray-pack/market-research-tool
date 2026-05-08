@@ -1,74 +1,65 @@
-# AI Market Research Tool — Project Onboarding
+# Stopamine — Project Onboarding
 
 ## What we're building
 
-A consumer-facing web app where a user types a product idea (e.g. "sleep masks for travelers") and gets back a structured market research report with:
+A mobile-first psychological recovery app that helps users overcome porn addiction and rewire their dopamine system. Serious, scientific tone — not preachy or religious.
 
-- Market demand
-- Target audience
-- Competitors & pricing
-- Go / No-Go verdict
+**Key insight:** Most existing apps (Quittr, Brainbuddy) are shallow. Stopamine goes deeper — psychological onboarding, identity-based habits, urge surfing tools, and smart notifications timed to the user's personal trigger windows.
 
 ## Stack
 
 | Tool | Role | Status |
 |---|---|---|
 | **Lovable** | Frontend / UI builder | Learning |
-| **Claude API** | Structuring & report generation | Some experience |
-| **Perplexity API** | Live web research | New |
+| **Claude API** | Personalized reframes & psychological content | Some experience |
+| **Perplexity API** | Live research (optional later) | New |
 | **Supabase** | Database + auth + Edge Functions | New |
 
-## Architecture / Flow
+## App Flow
 
-1. User submits a product idea
-2. **Perplexity API** does live web research on the topic
-3. **Claude API** structures the research into a clean report
-4. Report is displayed to the user and saved to **Supabase** per user account
+1. Deep onboarding funnel (5 screens): addiction assessment → what it costs you → trigger profile → identity statement → commitment signing
+2. Main dashboard: day counter, brain recovery timeline (0-90 days), daily check-in, streak
+3. Tools: SOS urge surfing button, reframes, cold exposure guide, if/then implementation planner
+4. Progress: streak calendar, total clean days (relapses don't erase progress), badges
+5. Paywall: monthly $19.99 vs annual $39.99 (~83% off, 7-day free trial)
 
 ## Monetization
 
-- 3 free reports
-- $9/month after that
+- Monthly: $19.99/month
+- Annual: $39.99/year (positioned as 83% off — ~$3.33/month)
+- 7-day free trial, cancel anytime
+- Strategy: high volume at low annual price — get people locked into annual
 
-## Learning Plan (started 2026-05-08)
+## Key Psychological Principles
 
-- **Week 1** — Lovable: learn the prompt → UI loop, build the skeleton UI with mock data
-- **Week 2** — Supabase: set up tables, read/write, connect to Lovable
-- **Week 3** — Integrate Claude + Perplexity via Supabase Edge Functions
+- Identity-based habits (James Clear) — "I am someone who is in control of my dopamine"
+- Commitment devices — signed pledge during onboarding
+- Variable reward schedules — unpredictable rewards keep engagement high (Duolingo model)
+- Loss aversion — streaks work because losing hurts more than gaining feels good
+- Implementation intentions — if/then planning, 2-3x more effective than motivation alone
+- Urge surfing — ride the wave (urges peak at 90 seconds then fade)
+- Progress visualization — dopamine system recovers over 90 days, show the user their brain healing
+- Smart notification timing — send at user's personal high-risk times, not random
+
+## Learning Plan (started 2026-05-09)
+
+- **Week 1** — Lovable: build Stopamine skeleton UI with mock data
+- **Week 2** — Supabase: auth, user data, streak tracking
+- **Week 3** — Claude API via Supabase Edge Functions (personalized reframes)
 - **Week 4** — Ship something real
 
 ## Current Status
 
 Week 1 — building the UI skeleton in Lovable. No API calls yet, using mock data.
 
-**First Lovable prompt to use:**
-```
-Build a market research tool web app.
-
-The main screen has:
-- A centered input field with placeholder "Enter your product idea (e.g. sleep masks for travelers)"
-- A "Generate Report" button below it
-- A loading state while the report generates
-
-The report section (shown after submitting) displays:
-- Market Demand
-- Target Audience
-- Competitors
-- Pricing
-- Go / No-Go Verdict
-
-Use a clean, minimal design. Dark sidebar on the left showing "Report History" with placeholder items. Top right has a "Sign In" button.
-
-Use hardcoded mock data for the report output for now — no API calls yet.
-```
-
 ## Collaborators
 
-- **Eray** — Noord-Brabant, initiator
-- **[Friend]** — Mac, collaborating via Claude Code
+- **Eray** (eray-pack) — Noord-Brabant, initiator
+- **Friend** (fgumiliza-blip) — Mac, collaborating via Claude Code
 
 ## Notes for Claude
 
-- We are learning the stack as we go — explain things clearly, don't assume prior knowledge of Lovable or Supabase.
-- Keep suggestions practical and scoped to the current week's goal.
-- The app should feel clean and modern, targeting indie hackers / startup founders as users.
+- We are learning the stack as we go — explain clearly, don't assume prior knowledge of Lovable or Supabase.
+- Keep suggestions scoped to the current week's goal.
+- Tone of the app: dark, serious, scientific. Think Headspace meets a clinical psych tool.
+- Target user: men 18-35 who are self-aware enough to seek help but need structure and accountability.
